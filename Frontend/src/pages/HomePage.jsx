@@ -78,7 +78,7 @@ export const HomePage = () => {
               Built for modern equity e-funding
             </div>
             <h1 className="mt-8 max-w-3xl font-display text-5xl font-bold leading-[1.04] text-ink sm:text-6xl">
-              Back breakout founders with the same clarity you expect from
+              Back breakout founders with the same clarity you expect chrome
               world-class SaaS.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-600">
