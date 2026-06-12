@@ -84,7 +84,7 @@ export const HomePage = () => {
             <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-600">
               CapitalBridge connects investors, startup creators, and admins in
               one transparent flow: discover projects, manage approvals, process
-              payments, and monitor performance.
+              payments, and Pointer performance.
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <Link to="/projects">
